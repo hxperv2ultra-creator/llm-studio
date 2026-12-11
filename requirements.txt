@@ -1,0 +1,7 @@
+# Web app
+fastapi>=0.110
+uvicorn>=0.29
+psutil>=5.9
+certifi
+# LLM engine (llama.cpp). The start scripts install a pre-built wheel so no compiler is needed.
+llama-cpp-python>=0.3.9

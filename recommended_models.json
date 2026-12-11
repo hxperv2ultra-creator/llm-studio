@@ -1,0 +1,263 @@
+{
+  "_help": "Edit freely. Fields: id (unique), name, category, params_b (billions of parameters), repo (Hugging Face GGUF repo), description, optional search (fallback search if the repo disappears), optional quant (force a quantization like Q4_K_M).",
+  "categories": [
+    "Best Overall",
+    "Ultra-Light / Low RAM",
+    "Coding",
+    "Reasoning"
+  ],
+  "models": [
+    {
+      "id": "qwen3-4b",
+      "name": "Qwen 3 4B",
+      "category": "Best Overall",
+      "params_b": 4.0,
+      "repo": "unsloth/Qwen3-4B-GGUF",
+      "description": "Excellent all-rounder for its size; strong at chat, writing and multilingual tasks.",
+      "search": "Qwen3-4B"
+    },
+    {
+      "id": "qwen3-8b",
+      "name": "Qwen 3 8B",
+      "category": "Best Overall",
+      "params_b": 8.2,
+      "repo": "unsloth/Qwen3-8B-GGUF",
+      "description": "One of the best 8B chat models; great general knowledge and instruction following.",
+      "search": "Qwen3-8B"
+    },
+    {
+      "id": "qwen3-14b",
+      "name": "Qwen 3 14B",
+      "category": "Best Overall",
+      "params_b": 14.8,
+      "repo": "unsloth/Qwen3-14B-GGUF",
+      "description": "Near-frontier quality for a home PC if you have 16 GB+ RAM.",
+      "search": "Qwen3-14B"
+    },
+    {
+      "id": "qwen2.5-7b",
+      "name": "Qwen 2.5 7B Instruct",
+      "category": "Best Overall",
+      "params_b": 7.6,
+      "repo": "bartowski/Qwen2.5-7B-Instruct-GGUF",
+      "description": "Reliable, well-tested assistant with long-context support.",
+      "search": "Qwen2.5-7B-Instruct"
+    },
+    {
+      "id": "qwen2.5-14b",
+      "name": "Qwen 2.5 14B Instruct",
+      "category": "Best Overall",
+      "params_b": 14.8,
+      "repo": "bartowski/Qwen2.5-14B-Instruct-GGUF",
+      "description": "Big step up in reasoning and writing over 7B models.",
+      "search": "Qwen2.5-14B-Instruct"
+    },
+    {
+      "id": "llama3.1-8b",
+      "name": "Llama 3.1 8B Instruct",
+      "category": "Best Overall",
+      "params_b": 8.0,
+      "repo": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF",
+      "description": "Meta's popular all-purpose model; natural conversational style.",
+      "search": "Meta-Llama-3.1-8B-Instruct"
+    },
+    {
+      "id": "gemma3-4b",
+      "name": "Gemma 3 4B",
+      "category": "Best Overall",
+      "params_b": 4.3,
+      "repo": "unsloth/gemma-3-4b-it-GGUF",
+      "description": "Google's friendly, well-written answers in a small package.",
+      "search": "gemma-3-4b-it"
+    },
+    {
+      "id": "gemma3-12b",
+      "name": "Gemma 3 12B",
+      "category": "Best Overall",
+      "params_b": 12.2,
+      "repo": "unsloth/gemma-3-12b-it-GGUF",
+      "description": "High-quality writing and summarizing; great for 16 GB machines.",
+      "search": "gemma-3-12b-it"
+    },
+    {
+      "id": "gemma2-9b",
+      "name": "Gemma 2 9B",
+      "category": "Best Overall",
+      "params_b": 9.2,
+      "repo": "bartowski/gemma-2-9b-it-GGUF",
+      "description": "Strong writer and summarizer from Google.",
+      "search": "gemma-2-9b-it"
+    },
+    {
+      "id": "mistral-7b",
+      "name": "Mistral 7B Instruct v0.3",
+      "category": "Best Overall",
+      "params_b": 7.2,
+      "repo": "bartowski/Mistral-7B-Instruct-v0.3-GGUF",
+      "description": "Fast, classic 7B assistant; good at following instructions.",
+      "search": "Mistral-7B-Instruct-v0.3"
+    },
+    {
+      "id": "phi4-14b",
+      "name": "Phi-4 14B",
+      "category": "Best Overall",
+      "params_b": 14.7,
+      "repo": "bartowski/phi-4-GGUF",
+      "description": "Microsoft's model with strong math and logic for its size.",
+      "search": "phi-4"
+    },
+    {
+      "id": "llama3.2-1b",
+      "name": "Llama 3.2 1B Instruct",
+      "category": "Ultra-Light / Low RAM",
+      "params_b": 1.2,
+      "repo": "bartowski/Llama-3.2-1B-Instruct-GGUF",
+      "description": "Tiny and very fast; fine for simple questions and rewriting text.",
+      "search": "Llama-3.2-1B-Instruct"
+    },
+    {
+      "id": "qwen2.5-1.5b",
+      "name": "Qwen 2.5 1.5B Instruct",
+      "category": "Ultra-Light / Low RAM",
+      "params_b": 1.5,
+      "repo": "bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+      "description": "Surprisingly capable for under 2 GB of RAM.",
+      "search": "Qwen2.5-1.5B-Instruct"
+    },
+    {
+      "id": "qwen3-1.7b",
+      "name": "Qwen 3 1.7B",
+      "category": "Ultra-Light / Low RAM",
+      "params_b": 2.0,
+      "repo": "unsloth/Qwen3-1.7B-GGUF",
+      "description": "Smallest Qwen 3 that still reasons decently; runs on almost anything.",
+      "search": "Qwen3-1.7B"
+    },
+    {
+      "id": "gemma2-2b",
+      "name": "Gemma 2 2B",
+      "category": "Ultra-Light / Low RAM",
+      "params_b": 2.6,
+      "repo": "bartowski/gemma-2-2b-it-GGUF",
+      "description": "Pleasant small chat model from Google.",
+      "search": "gemma-2-2b-it"
+    },
+    {
+      "id": "llama3.2-3b",
+      "name": "Llama 3.2 3B Instruct",
+      "category": "Ultra-Light / Low RAM",
+      "params_b": 3.2,
+      "repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+      "description": "Great quality-per-GB for 4-8 GB laptops.",
+      "search": "Llama-3.2-3B-Instruct"
+    },
+    {
+      "id": "qwen2.5-3b",
+      "name": "Qwen 2.5 3B Instruct",
+      "category": "Ultra-Light / Low RAM",
+      "params_b": 3.1,
+      "repo": "bartowski/Qwen2.5-3B-Instruct-GGUF",
+      "description": "Balanced small model, good at structured answers.",
+      "search": "Qwen2.5-3B-Instruct"
+    },
+    {
+      "id": "phi3.5-mini",
+      "name": "Phi-3.5 Mini",
+      "category": "Ultra-Light / Low RAM",
+      "params_b": 3.8,
+      "repo": "bartowski/Phi-3.5-mini-instruct-GGUF",
+      "description": "Compact Microsoft model, strong at reasoning and English text.",
+      "search": "Phi-3.5-mini-instruct"
+    },
+    {
+      "id": "phi4-mini",
+      "name": "Phi-4 Mini",
+      "category": "Ultra-Light / Low RAM",
+      "params_b": 3.8,
+      "repo": "bartowski/microsoft_Phi-4-mini-instruct-GGUF",
+      "description": "Newer Phi with better math and instruction following.",
+      "search": "Phi-4-mini-instruct"
+    },
+    {
+      "id": "qwen2.5-coder-1.5b",
+      "name": "Qwen 2.5 Coder 1.5B",
+      "category": "Coding",
+      "params_b": 1.5,
+      "repo": "bartowski/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+      "description": "Small code helper for snippets and explanations.",
+      "search": "Qwen2.5-Coder-1.5B-Instruct"
+    },
+    {
+      "id": "qwen2.5-coder-3b",
+      "name": "Qwen 2.5 Coder 3B",
+      "category": "Coding",
+      "params_b": 3.1,
+      "repo": "bartowski/Qwen2.5-Coder-3B-Instruct-GGUF",
+      "description": "Good coding assistant for low-RAM laptops.",
+      "search": "Qwen2.5-Coder-3B-Instruct"
+    },
+    {
+      "id": "qwen2.5-coder-7b",
+      "name": "Qwen 2.5 Coder 7B",
+      "category": "Coding",
+      "params_b": 7.6,
+      "repo": "bartowski/Qwen2.5-Coder-7B-Instruct-GGUF",
+      "description": "Best-in-class 7B coder: writes, fixes and explains code.",
+      "search": "Qwen2.5-Coder-7B-Instruct"
+    },
+    {
+      "id": "qwen2.5-coder-14b",
+      "name": "Qwen 2.5 Coder 14B",
+      "category": "Coding",
+      "params_b": 14.8,
+      "repo": "bartowski/Qwen2.5-Coder-14B-Instruct-GGUF",
+      "description": "Serious coding power if you have 16 GB+ RAM.",
+      "search": "Qwen2.5-Coder-14B-Instruct"
+    },
+    {
+      "id": "r1-distill-qwen-1.5b",
+      "name": "DeepSeek-R1-Distill-Qwen 1.5B",
+      "category": "Reasoning",
+      "params_b": 1.8,
+      "repo": "bartowski/DeepSeek-R1-Distill-Qwen-1.5B-GGUF",
+      "description": "Tiny model that 'thinks out loud' before answering math questions.",
+      "search": "DeepSeek-R1-Distill-Qwen-1.5B"
+    },
+    {
+      "id": "r1-distill-qwen-7b",
+      "name": "DeepSeek-R1-Distill-Qwen 7B",
+      "category": "Reasoning",
+      "params_b": 7.6,
+      "repo": "bartowski/DeepSeek-R1-Distill-Qwen-7B-GGUF",
+      "description": "Step-by-step reasoning for math and logic puzzles.",
+      "search": "DeepSeek-R1-Distill-Qwen-7B"
+    },
+    {
+      "id": "r1-distill-llama-8b",
+      "name": "DeepSeek-R1-Distill-Llama 8B",
+      "category": "Reasoning",
+      "params_b": 8.0,
+      "repo": "bartowski/DeepSeek-R1-Distill-Llama-8B-GGUF",
+      "description": "Reasoning model on a Llama base; good general + logic mix.",
+      "search": "DeepSeek-R1-Distill-Llama-8B"
+    },
+    {
+      "id": "r1-distill-qwen-14b",
+      "name": "DeepSeek-R1-Distill-Qwen 14B",
+      "category": "Reasoning",
+      "params_b": 14.8,
+      "repo": "bartowski/DeepSeek-R1-Distill-Qwen-14B-GGUF",
+      "description": "Much stronger reasoning; needs 16 GB+ RAM.",
+      "search": "DeepSeek-R1-Distill-Qwen-14B"
+    },
+    {
+      "id": "qwen3-8b-think",
+      "name": "Qwen 3 8B (thinking mode)",
+      "category": "Reasoning",
+      "params_b": 8.2,
+      "repo": "unsloth/Qwen3-8B-GGUF",
+      "description": "Thinks step by step by default; add /no_think to a message for quick answers.",
+      "search": "Qwen3-8B"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "_help": "Huge models list (same format as recommended_models.json). Extra fields: active_b = active parameters per token for MoE models (used for speed estimates), kv_mb_per_1k = KV cache MB per 1,000 tokens at f16.",
+  "categories": [
+    "MoE: Huge but Fast",
+    "Dense 24–32B",
+    "Dense 70B+",
+    "Frontier-Scale (64 GB+ RAM)"
+  ],
+  "models": [
+    {
+      "id": "qwen3-30b-a3b",
+      "name": "Qwen 3 30B-A3B",
+      "category": "MoE: Huge but Fast",
+      "params_b": 30.5,
+      "active_b": 3.3,
+      "repo": "unsloth/Qwen3-30B-A3B-GGUF",
+      "description": "30B knowledge, but only 3B active per word, so it runs nearly as fast as a 3B model.",
+      "search": "Qwen3-30B-A3B",
+      "kv_mb_per_1k": 96
+    },
+    {
+      "id": "qwen3-coder-30b-a3b",
+      "name": "Qwen 3 Coder 30B-A3B",
+      "category": "MoE: Huge but Fast",
+      "params_b": 30.5,
+      "active_b": 3.3,
+      "repo": "unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF",
+      "description": "Strong local coding model with small-model speed.",
+      "search": "Qwen3-Coder-30B-A3B-Instruct",
+      "kv_mb_per_1k": 96
+    },
+    {
+      "id": "gpt-oss-20b",
+      "name": "gpt-oss 20B",
+      "category": "MoE: Huge but Fast",
+      "params_b": 21,
+      "active_b": 3.6,
+      "repo": "ggml-org/gpt-oss-20b-GGUF",
+      "description": "OpenAI's open-weight reasoning model; 3.6B active, fits in ~13 GB.",
+      "search": "gpt-oss-20b",
+      "kv_mb_per_1k": 48,
+      "quant": "MXFP4"
+    },
+    {
+      "id": "gpt-oss-120b",
+      "name": "gpt-oss 120B",
+      "category": "MoE: Huge but Fast",
+      "params_b": 117,
+      "active_b": 5.1,
+      "repo": "ggml-org/gpt-oss-120b-GGUF",
+      "description": "Near-frontier reasoning with only 5B active; needs ~64 GB RAM (or RAM+VRAM).",
+      "search": "gpt-oss-120b",
+      "kv_mb_per_1k": 72,
+      "quant": "MXFP4"
+    },
+    {
+      "id": "llama4-scout",
+      "name": "Llama 4 Scout 109B-A17B",
+      "category": "MoE: Huge but Fast",
+      "params_b": 109,
+      "active_b": 17,
+      "repo": "unsloth/Llama-4-Scout-17B-16E-Instruct-GGUF",
+      "description": "Meta's MoE with very long context; 17B active.",
+      "search": "Llama-4-Scout-17B-16E-Instruct",
+      "kv_mb_per_1k": 192
+    },
+    {
+      "id": "mistral-small-24b",
+      "name": "Mistral Small 3.2 24B",
+      "category": "Dense 24–32B",
+      "params_b": 24,
+      "repo": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF",
+      "description": "Excellent all-rounder; the sweet spot for 16–24 GB machines.",
+      "search": "Mistral-Small-3.2-24B-Instruct",
+      "kv_mb_per_1k": 160
+    },
+    {
+      "id": "gemma3-27b",
+      "name": "Gemma 3 27B",
+      "category": "Dense 24–32B",
+      "params_b": 27,
+      "repo": "unsloth/gemma-3-27b-it-GGUF",
+      "description": "Google's best open model in this class; great writing.",
+      "search": "gemma-3-27b-it",
+      "kv_mb_per_1k": 400
+    },
+    {
+      "id": "qwen3-32b",
+      "name": "Qwen 3 32B",
+      "category": "Dense 24–32B",
+      "params_b": 32.8,
+      "repo": "unsloth/Qwen3-32B-GGUF",
+      "description": "Top-tier dense model for reasoning, coding and multilingual chat.",
+      "search": "Qwen3-32B",
+      "kv_mb_per_1k": 256
+    },
+    {
+      "id": "qwen2.5-32b",
+      "name": "Qwen 2.5 32B Instruct",
+      "category": "Dense 24–32B",
+      "params_b": 32.8,
+      "repo": "bartowski/Qwen2.5-32B-Instruct-GGUF",
+      "description": "Proven, strong general assistant.",
+      "search": "Qwen2.5-32B-Instruct",
+      "kv_mb_per_1k": 256
+    },
+    {
+      "id": "qwen2.5-coder-32b",
+      "name": "Qwen 2.5 Coder 32B",
+      "category": "Dense 24–32B",
+      "params_b": 32.8,
+      "repo": "bartowski/Qwen2.5-Coder-32B-Instruct-GGUF",
+      "description": "One of the best open coding models.",
+      "search": "Qwen2.5-Coder-32B-Instruct",
+      "kv_mb_per_1k": 256
+    },
+    {
+      "id": "r1-distill-qwen-32b",
+      "name": "DeepSeek-R1-Distill-Qwen 32B",
+      "category": "Dense 24–32B",
+      "params_b": 32.8,
+      "repo": "bartowski/DeepSeek-R1-Distill-Qwen-32B-GGUF",
+      "description": "Deep step-by-step reasoning for math and logic.",
+      "search": "DeepSeek-R1-Distill-Qwen-32B",
+      "kv_mb_per_1k": 256
+    },
+    {
+      "id": "llama3.3-70b",
+      "name": "Llama 3.3 70B Instruct",
+      "category": "Dense 70B+",
+      "params_b": 70.6,
+      "repo": "bartowski/Llama-3.3-70B-Instruct-GGUF",
+      "description": "Meta's flagship dense model; excellent general quality.",
+      "search": "Llama-3.3-70B-Instruct",
+      "kv_mb_per_1k": 320
+    },
+    {
+      "id": "qwen2.5-72b",
+      "name": "Qwen 2.5 72B Instruct",
+      "category": "Dense 70B+",
+      "params_b": 72.7,
+      "repo": "bartowski/Qwen2.5-72B-Instruct-GGUF",
+      "description": "Very strong knowledge, writing and multilingual skills.",
+      "search": "Qwen2.5-72B-Instruct",
+      "kv_mb_per_1k": 320
+    },
+    {
+      "id": "r1-distill-llama-70b",
+      "name": "DeepSeek-R1-Distill-Llama 70B",
+      "category": "Dense 70B+",
+      "params_b": 70.6,
+      "repo": "bartowski/DeepSeek-R1-Distill-Llama-70B-GGUF",
+      "description": "Best-in-class open reasoning in a dense 70B.",
+      "search": "DeepSeek-R1-Distill-Llama-70B",
+      "kv_mb_per_1k": 320
+    },
+    {
+      "id": "qwen3-235b-a22b",
+      "name": "Qwen 3 235B-A22B",
+      "category": "Frontier-Scale (64 GB+ RAM)",
+      "params_b": 235,
+      "active_b": 22,
+      "repo": "unsloth/Qwen3-235B-A22B-GGUF",
+      "description": "Frontier-class MoE; 22B active. Needs ~80 GB+ even at 2-bit.",
+      "search": "Qwen3-235B-A22B",
+      "kv_mb_per_1k": 188
+    },
+    {
+      "id": "deepseek-r1-671b",
+      "name": "DeepSeek R1 671B",
+      "category": "Frontier-Scale (64 GB+ RAM)",
+      "params_b": 671,
+      "active_b": 37,
+      "repo": "unsloth/DeepSeek-R1-GGUF",
+      "description": "The full DeepSeek R1 (37B active). 1.58-bit version is ~131 GB: a workstation experiment.",
+      "search": "DeepSeek-R1",
+      "kv_mb_per_1k": 70
+    }
+  ]
+}
